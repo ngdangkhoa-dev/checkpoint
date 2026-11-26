@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "checkpoint"
+version = "0.1.0"
+description = "Session handoff notes your next AI session can actually use"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Nguyen Dang Khoa" },
+]
+requires-python = ">=3.9"
+keywords = ["ai", "handoff", "session-notes", "vibe-coding", "cli"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Environment :: Console",
+    "Topic :: Software Development",
+]
+
+[project.urls]
+Homepage = "https://github.com/ngdangkhoa-dev/checkpoint"
+
+[project.scripts]
+checkpoint = "checkpoint.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["checkpoint*"]
